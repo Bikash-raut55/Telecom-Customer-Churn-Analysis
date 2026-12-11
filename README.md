@@ -49,7 +49,7 @@ The analysis identified 530 historical high-risk customers recorded as not churn
 
 ## Interactive Tableau Dashboard
 
-Dashboard link will be added after publication on Tableau Public.
+[View Interactive Tableau Dashboard](https://public.tableau.com/app/profile/bikash.raut/viz/TelecommunicationsCustomerChurnAnalysisandPrediction/TelcoChurnOverview)
 
 ## Conclusion
 
